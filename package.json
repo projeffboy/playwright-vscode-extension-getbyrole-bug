@@ -1,0 +1,11 @@
+{
+  "name": "playwright-vscode-extension-getbyrole-bug",
+  "version": "1.0.0",
+  "description": "Playwright test for VS Code extension getByRole bug",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
